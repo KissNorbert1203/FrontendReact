@@ -1,18 +1,66 @@
-import Header from './components/Header'
-import Footer from './components/Footer';
-import StudentList from './components/StudentList'
+import Termek from './components/Termekek'
+import './App.css'
 
-
-export default function App(){
-  return(
+function Student({ name, className, profession }) {
+  return (
     <>
-      <Header />
-      <StudentList />
-      <Footer />
+      <h2>{name}</h2>
+      <h3> {className}</h3>
+      <p>{profession}</p>
     </>
   )
 }
 
+/* import Header from './components/Header'
+import Footer from './components/Footer';
+import StudentList from './components/StudentList' */
+
+
+export default function App() {
+  return (
+    <>
+      <Termek
+        nev="porszivo"
+        kategoria="haztartasi"
+        ar="15 000 Ft"
+        leiras="nagyon jo"
+        ertekeles="5.0"
+      />
+      <Termek
+        nev="gamer egér"
+        kategoria="játék"
+        ar="20 000 Ft"
+        leiras="szenzoros"
+        ertekeles="4.5"
+      />
+      <Termek
+        nev="karóra"
+        kategoria="digitális"
+        ar="45 000 Ft"
+        leiras="NFC"
+        ertekeles="4.0"
+      />
+      {/* 
+      <Student
+        name = "Norbi"
+        className = "klassz"
+        profession = "profi"
+      />
+      <Student 
+        name = "Dévid"
+        className = "klassz2"
+        profession = "profi2"
+      />
+      <Student 
+        name = "Dominik"
+        className = "klassz3"
+        profession = "profi3"
+      />
+      */}
+
+    </>
+  )
+}
 /* 
 export default function Udvozlet(){
   return (
