@@ -1,6 +1,6 @@
 import Termek from './components/Termekek'
 import './App.css'
-
+/*
 function Student({ name, className, profession }) {
   return (
     <>
@@ -10,7 +10,7 @@ function Student({ name, className, profession }) {
     </>
   )
 }
-
+*/
 /* import Header from './components/Header'
 import Footer from './components/Footer';
 import StudentList from './components/StudentList' */
