@@ -1,9 +1,8 @@
-export default function StudentCard(){
+export default function StudentCard({name, github}){
   return(
     <>
-        <p>Dominik</p>
-        <p>Szoftverfejlesztő</p>
-        <p>Python</p>
+        {github && <p>Github: {name}</p> }
+        {github && <p>Github: {name}</p> }
     </>
   )
 }

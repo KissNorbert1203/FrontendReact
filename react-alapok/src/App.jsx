@@ -1,6 +1,45 @@
+
+/*import UserStatus from './components/UserStatus'*/
+import Student from './components/Student'
+import Admin from './components/Admin'
+import AgeCheck from './components/AgeCheck'
+import Login from './components/Login'
+import StudentCard from './components/StudentCard'
+
+export default function App() {
+  return (
+    <>
+      <Student
+        present = {true}
+        name = "Kiss Péter" />
+      <Student
+        present = {false}
+        name = "Urbán Dávid Péter" />
+
+      <Admin isAdmin = {true}/>
+      <Admin isAdmin = {false}/>
+
+      <AgeCheck kor = {20}/>
+      <AgeCheck kor = {15}/>
+
+      <Login isLoggedIn={true}/>
+      <Login isLoggedIn={false}/>
+
+      <StudentCard name="asd" />
+    </>
+  )
+}
+
+
+
+
+
+
+
+
+/*
 import Termek from './components/Termekek'
 import './App.css'
-/*
 function Student({ name, className, profession }) {
   return (
     <>
@@ -13,7 +52,7 @@ function Student({ name, className, profession }) {
 */
 /* import Header from './components/Header'
 import Footer from './components/Footer';
-import StudentList from './components/StudentList' */
+import StudentList from './components/StudentList'
 
 
 export default function App() {
@@ -40,7 +79,7 @@ export default function App() {
         leiras="NFC"
         ertekeles="4.0"
       />
-      {/* 
+      {
       <Student
         name = "Norbi"
         className = "klassz"
@@ -56,7 +95,7 @@ export default function App() {
         className = "klassz3"
         profession = "profi3"
       />
-      */}
+      }
 
     </>
   )
