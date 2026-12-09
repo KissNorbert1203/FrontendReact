@@ -1,36 +1,47 @@
 import Header from './components/Header'
-/*import StudentCard from './components/StudentCard'*/
 import Footer from './components/Footer'
 import StudentCard from './components/StudentCard'
-/*import './App.css'*/
-
+ 
 export default function App() {
   return (
     <>
-      <Header />
-      <StudentCard 
-        name="Imre"
-        className="elso"
-        language="JavaScript"
-        projectFinished={true}
-        github="Imre123"
-        score={90}
-        />
-      <StudentCard 
-        name="Lajos"
-        className="masodik"
-        language="TypeScript"
-        projectFinished={false}
-        github=""
-        score={60}/>
-      <StudentCard 
-        name="Mátyás"
-        className="harmadik"
+      <Header/>
+      <div className='container'>
+
+        <h1 className="text-primary">Főcím</h1>
+        <div className='row'>
+
+        <StudentCard
+        name="Peti"
+        className='col-3'
+        osztalyName="13A"
         language="C#"
         projectFinished={true}
         github=""
-        score={85}/>
-      <Footer />
+        pontok={100}
+        />
+        <StudentCard
+        name="Gabi"
+        className='col-3'
+        osztalyName="13A"
+        language="java"
+        projectFinished={false}
+        github="GabiGithub"
+        pontok={30}
+        />
+        <StudentCard
+        name="Sanyi"
+        className='col-3'
+        osztalyName="13A"
+        language="python"
+        projectFinished={false}
+        github="SanyiGithub"
+        pontok={70}
+        />
+        </div>
+      </div>
+ 
+      <Footer/>
     </>
   )
 }
