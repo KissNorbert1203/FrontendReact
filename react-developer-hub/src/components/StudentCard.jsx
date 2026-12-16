@@ -1,17 +1,15 @@
 
 
-export default function StudentCard({name, osztaly, age, image, github, skills, active}){
+export default function StudentCard({name, className, age, image, github, skills, active}){
     return(
-        <div>
-            <ul>
-                <li>{name}</li>
-                <li>{osztaly}</li>
-                <li>{age}</li>
-                <li>{image}</li>
-                <li>github: {github}</li>
-                <li>{skills}</li>
-                <li>{active}</li>
-            </ul>
-        </div>
+        <article className="card">
+            <img src={image} className="rounded-circle"/>
+                <p>Név: {name}</p>
+                <p>Osztály: {className}</p>
+                <p>Kor: {age}</p>
+                <p>Github: {github}</p>
+                <p>Képességek: {skills}</p>
+                <p>{active ? "Aktív felhasználó" : "Inaktív felhasználó"}</p>
+        </article>
     )
 }

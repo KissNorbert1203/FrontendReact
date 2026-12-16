@@ -4,7 +4,7 @@ export const students = [
     name: "Kiss Péter", 
     className: "13.A", 
     age: 19,
-    image: "/images/student1.jpg", 
+    image: "../../public/images/student1.jpg", 
     github: "kissp",
     skills: ["JavaScript", "React", "Node.js"], 
     active: true 
@@ -14,7 +14,7 @@ export const students = [
     name: "Nagy Anna", 
     className: "13.A", 
     age: 18,
-    image: "/images/student2.jpg",
+    image: "../../public/images/student2.jpg",
     github: "nagyanna",
     skills: ["HTML", "CSS", "React"], 
     active: true 
@@ -24,7 +24,7 @@ export const students = [
     name: "Tóth Gábor", 
     className: "13.B", 
     age: 19,
-    image: "/images/student3.jpg", 
+    image: "../../public/images/student3.jpg", 
     github: "",
     skills: ["Python", "JavaScript"], 
     active: false 
